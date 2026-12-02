@@ -49,7 +49,7 @@ def min_por_km_minimo(conexiones: list[dict]) -> float:
 
 def obtener_heuristica(estaciones: dict, conexiones: list[dict]):
     from datos import heuristica
-    return heuristica, 
+    return heuristica,  "src/datos.py"
 
 
 def dijkstra(grafo: dict[str, dict[str, float]], origenes: set[str], destinos: set[str]):
